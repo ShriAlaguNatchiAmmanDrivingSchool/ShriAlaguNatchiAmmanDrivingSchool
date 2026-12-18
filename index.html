@@ -1,0 +1,1481 @@
+<!DOCTYPE html>
+<html lang="ta" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <title>ஸ்ரீ அழகு நாச்சியம்மன் ஓட்டுநர் பயிற்சி பள்ளி | Driving School</title>
+  <meta name="description" content="கார் மற்றும் இருசக்கர வாகனப் பயிற்சி, LLR, DL, உரிமம் புதுப்பித்தல் உள்ளிட்ட RTO சேவைகளுக்கு அணுகுங்கள்." />
+  <meta name="keywords" content="Driving school, LLR service, DL license, RTO services, Tamil nadu driving school, udumalpet, tiruppur, udumalaipettai, car, bike" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shri Alagu Natchi Amman Driving School | ஸ்ரீ அழகு நாச்சியம்மன் ஓட்டுநர் பயிற்சி பள்ளி</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Tamil:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Noto Sans Tamil', 'Inter', system-ui, -apple-system, sans-serif;
+    }
+    .hero-pattern {
+      background-color: #0f172a;
+      background-image:
+        radial-gradient(at 15% 20%, rgba(245, 158, 11, 0.16) 0px, transparent 50%),
+        radial-gradient(at 85% 80%, rgba(56, 189, 248, 0.12) 0px, transparent 50%);
+    }
+    .road-dash {
+      stroke-dasharray: 12 10;
+      animation: dashMove 1.8s linear infinite;
+    }
+    @keyframes dashMove {
+      to {
+        stroke-dashoffset: -44;
+      }
+    }
+    .fade-in {
+      animation: fadeIn 0.25s ease-out;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased selection:bg-amber-200 selection:text-slate-900">
+
+  <!-- Sticky Navigation -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex items-center justify-between h-16 gap-3">
+        <!-- Brand -->
+        <a href="#home" class="flex items-center gap-2.5 min-w-0 group">
+          <div class="w-10 h-10 rounded-xl bg-slate-900 text-amber-400 flex items-center justify-center shrink-0 shadow-sm group-hover:bg-amber-500 group-hover:text-slate-950 transition-colors">
+            <svg viewBox="0 0 24 24" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"></circle>
+              <circle cx="12" cy="12" r="2.5"></circle>
+              <path d="M12 14.5V21"></path>
+              <path d="M9.7 10.8L3.5 9"></path>
+              <path d="M14.3 10.8L20.5 9"></path>
+            </svg>
+          </div>
+          <div class="truncate">
+            <div id="brandTitle" class="text-sm sm:text-base font-extrabold text-slate-900 leading-tight truncate">
+              ஸ்ரீ அழகு நாச்சியம்மன்
+            </div>
+            <div id="brandSubtitle" class="text-[11px] sm:text-xs font-medium text-amber-700 leading-tight truncate">
+              ஓட்டுநர் பயிற்சி பள்ளி • சாளையூர், உடுமலைப்பேட்டை
+            </div>
+          </div>
+        </a>
+
+        <!-- Desktop Nav -->
+        <nav class="hidden md:flex items-center gap-5 text-sm font-semibold text-slate-700" aria-label="Main navigation">
+          <a href="#courses" id="navCourses" class="hover:text-amber-600 transition-colors">பயிற்சிகள்</a>
+          <a href="#checklist" id="navChecklist" class="hover:text-amber-600 transition-colors">ஆவணங்கள்</a>
+          <a href="#enroll" id="navEnroll" class="hover:text-amber-600 transition-colors">சேர்க்கை</a>
+          <a href="#faq" id="navFaq" class="hover:text-amber-600 transition-colors">கேள்விகள்</a>
+          <a href="#contact" id="navContact" class="hover:text-amber-600 transition-colors">தொடர்பு</a>
+        </nav>
+
+        <!-- Actions -->
+        <div class="flex items-center gap-2 shrink-0">
+          <button
+            id="langToggleBtn"
+            type="button"
+            class="px-3 py-1.5 rounded-lg border border-slate-300 bg-slate-100 hover:bg-slate-200 text-xs sm:text-sm font-bold text-slate-800 transition-colors flex items-center gap-1.5"
+            aria-label="Switch language"
+          >
+            <i data-lucide="languages" class="w-4 h-4 text-amber-600"></i>
+            <span id="langToggleLabel">English</span>
+          </button>
+
+          <a
+            href="tel:+919944137941"
+            class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs sm:text-sm shadow-sm transition-colors"
+          >
+            <i data-lucide="phone-call" class="w-4 h-4"></i>
+            <span>99441 37941</span>
+          </a>
+
+          <button
+            id="mobileMenuBtn"
+            type="button"
+            class="md:hidden p-2 rounded-lg text-slate-700 hover:bg-slate-100 transition-colors"
+            aria-label="Open menu"
+            aria-expanded="false"
+          >
+            <i data-lucide="menu" class="w-5 h-5"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Menu Drawer -->
+      <div id="mobileMenu" class="hidden md:hidden pb-4 pt-2 border-t border-slate-100 space-y-1 fade-in">
+        <a href="#courses" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-semibold text-slate-700 hover:bg-amber-50 hover:text-amber-700" data-key="navCourses">பயிற்சிகள்</a>
+        <a href="#checklist" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-semibold text-slate-700 hover:bg-amber-50 hover:text-amber-700" data-key="navChecklist">ஆவணங்கள்</a>
+        <a href="#enroll" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-semibold text-slate-700 hover:bg-amber-50 hover:text-amber-700" data-key="navEnroll">சேர்க்கை</a>
+        <a href="#faq" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-semibold text-slate-700 hover:bg-amber-50 hover:text-amber-700" data-key="navFaq">கேள்விகள்</a>
+        <a href="#contact" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-semibold text-slate-700 hover:bg-amber-50 hover:text-amber-700" data-key="navContact">தொடர்பு</a>
+        <div class="pt-2 grid grid-cols-1 gap-2">
+          <a href="tel:+919944137941" class="text-center py-2.5 rounded-lg bg-amber-500 text-slate-950 font-bold text-sm">
+            99441 37941
+          </a>
+          <div class="grid grid-cols-2 gap-2">
+            <a href="tel:+919443371979" class="text-center py-2.5 rounded-lg bg-slate-900 text-white font-bold text-sm">
+              94433 71979
+            </a>
+            <a href="tel:+919500320029" class="text-center py-2.5 rounded-lg bg-slate-900 text-white font-bold text-sm">
+              95003 20029
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero-pattern text-white relative overflow-hidden">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-16 lg:py-20">
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+        <!-- Left Copy -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/15 border border-amber-400/30 text-amber-300 text-xs sm:text-sm font-semibold">
+            <i data-lucide="shield-check" class="w-4 h-4"></i>
+            <span id="heroBadge">பாதுகாப்பான பயிற்சி • அனைத்து RTO சேவைகள்</span>
+          </div>
+
+          <h1 id="heroTitle" class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight text-white">
+            நம்பிக்கையுடன் வாகனம் ஓட்டக் கற்றுக்கொள்ளுங்கள்
+          </h1>
+
+          <p id="heroDesc" class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl">
+            ஸ்ரீ அழகு நாச்சியம்மன் ஓட்டுநர் பயிற்சி பள்ளியில் கார் மற்றும் இருசக்கர வாகனப் பயிற்சி, LLR / நிரந்தர ஓட்டுநர் உரிமம் (DL), உரிமம் புதுப்பித்தல், வாகன பெயர் மாற்றம் மற்றும் FC உள்ளிட்ட அனைத்து RTO சேவைகளையும் ஒரே இடத்தில் பெறுங்கள்.
+          </p>
+
+          <!-- Primary CTAs -->
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <a
+              href="#enroll"
+              id="heroCtaPrimary"
+              class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-sm sm:text-base shadow-lg shadow-amber-500/20 transition-all"
+            >
+              <i data-lucide="clipboard-edit" class="w-5 h-5"></i>
+              <span id="heroCtaPrimaryText">இப்போதே சேரவும் / விசாரிக்கவும்</span>
+            </a>
+
+            <a
+              href="https://wa.me/919944137941"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm sm:text-base shadow-lg transition-all"
+            >
+              <i data-lucide="message-circle" class="w-5 h-5"></i>
+              <span id="heroCtaWhatsappText">WhatsApp மூலம் பேச</span>
+            </a>
+          </div>
+
+          <!-- Quick Trust Highlights (Strictly Grounded) -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-4 border-t border-slate-800">
+            <div class="flex items-center gap-2.5 text-sm text-slate-200">
+              <div class="w-8 h-8 rounded-lg bg-amber-500/20 text-amber-400 flex items-center justify-center shrink-0">
+                <i data-lucide="star" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <div class="font-bold text-white">5.0 ★</div>
+                <div id="statRatingLabel" class="text-xs text-slate-400">Justdial மதிப்பீடு</div>
+              </div>
+            </div>
+            <div class="flex items-center gap-2.5 text-sm text-slate-200">
+              <div class="w-8 h-8 rounded-lg bg-sky-500/20 text-sky-400 flex items-center justify-center shrink-0">
+                <i data-lucide="clock" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <div id="statTimingTitle" class="font-bold text-white">நெகிழ்வான நேரம்</div>
+                <div id="statTimingLabel" class="text-xs text-slate-400">திங்கள் – ஞாயிறு பயிற்சி</div>
+              </div>
+            </div>
+            <div class="flex items-center gap-2.5 text-sm text-slate-200">
+              <div class="w-8 h-8 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0">
+                <i data-lucide="map-pin" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <div id="statLocationTitle" class="font-bold text-white">சாலையூர், பொள்ளாச்சி</div>
+                <div id="statLocationLabel" class="text-xs text-slate-400">ஆனைமலை மெயின் ரோடு</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Visual Dashboard Card (Clean Inline SVG) -->
+        <div class="lg:col-span-5">
+          <div class="bg-slate-800/80 border border-slate-700/80 rounded-2xl p-5 sm:p-6 shadow-2xl backdrop-blur">
+            <!-- Custom SVG Road & Car Graphic -->
+            <div class="rounded-xl bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 border border-slate-700 p-4 mb-5">
+              <svg viewBox="0 0 400 180" class="w-full h-auto" role="img" aria-label="Safe Driving Illustration">
+                <defs>
+                  <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#1e293b" />
+                    <stop offset="100%" stop-color="#0f172a" />
+                  </linearGradient>
+                  <linearGradient id="carGrad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#fbbf24" />
+                    <stop offset="100%" stop-color="#d97706" />
+                  </linearGradient>
+                </defs>
+                <rect width="400" height="180" rx="12" fill="url(#skyGrad)" />
+                <!-- Distant hills -->
+                <path d="M0 115 Q70 75 150 105 T300 95 T400 110 L400 180 L0 180 Z" fill="#1e293b" opacity="0.9" />
+                <!-- Road -->
+                <path d="M0 130 L400 130 L400 180 L0 180 Z" fill="#334155" />
+                <line x1="0" y1="155" x2="400" y2="155" stroke="#f8fafc" stroke-width="3" class="road-dash" />
+                <!-- Sun / Signal -->
+                <circle cx="335" cy="42" r="18" fill="#f59e0b" opacity="0.22" />
+                <circle cx="335" cy="42" r="10" fill="#fbbf24" />
+                <!-- Traffic Cone -->
+                <polygon points="62,132 70,108 78,132" fill="#f97316" />
+                <rect x="58" y="130" width="24" height="4" rx="2" fill="#ea580c" />
+                <line x1="66" y1="120" x2="74" y2="120" stroke="#ffffff" stroke-width="2.5" />
+                <!-- Stylized Hatchback Car -->
+                <g transform="translate(135, 84)">
+                  <!-- Car shadow -->
+                  <ellipse cx="75" cy="54" rx="68" ry="6" fill="#020617" opacity="0.5" />
+                  <!-- Car body -->
+                  <path d="M12 36 L22 14 Q28 4 44 4 L92 4 Q108 4 118 16 L136 22 Q146 25 146 36 L146 46 Q146 50 140 50 L10 50 Q4 50 4 44 Z" fill="url(#carGrad)" />
+                  <!-- Windows -->
+                  <path d="M30 10 L70 10 L70 25 L24 25 Z" fill="#0f172a" opacity="0.85" />
+                  <path d="M76 10 L95 10 Q104 10 111 19 L115 25 L76 25 Z" fill="#0f172a" opacity="0.85" />
+                  <!-- L-Board Badge on roof -->
+                  <rect x="58" y="-12" width="26" height="16" rx="3" fill="#ffffff" stroke="#ef4444" stroke-width="2" />
+                  <text x="71" y="0" text-anchor="middle" fill="#dc2626" font-size="12" font-weight="800" font-family="Inter, sans-serif">L</text>
+                  <!-- Headlight -->
+                  <rect x="136" y="29" width="9" height="6" rx="2" fill="#fef08a" />
+                  <!-- Wheels -->
+                  <circle cx="34" cy="49" r="13" fill="#0f172a" />
+                  <circle cx="34" cy="49" r="6" fill="#cbd5e1" />
+                  <circle cx="116" cy="49" r="13" fill="#0f172a" />
+                  <circle cx="116" cy="49" r="6" fill="#cbd5e1" />
+                </g>
+              </svg>
+            </div>
+
+            <!-- Quick Contact Card inside Hero -->
+            <div class="space-y-3">
+              <div class="flex items-center justify-between text-xs uppercase tracking-wider font-bold text-amber-400">
+                <span id="heroCardHeading">நேரடி தொடர்பு எண்கள்</span>
+                <span id="heroCardStatus" class="inline-flex items-center gap-1.5 text-emerald-400">
+                  <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                  <span>திறந்துள்ளது</span>
+                </span>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                <button
+                  type="button"
+                  data-copy-phone="9944137941"
+                  class="copy-phone-btn flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-slate-900/90 hover:bg-slate-700 border border-slate-700 text-left transition-colors"
+                >
+                  <div>
+                    <div class="text-[11px] text-slate-400" data-phone-label="1">தொடர்பு எண் 1</div>
+                    <div class="text-sm font-extrabold text-white tracking-wide">99441 37941</div>
+                  </div>
+                  <i data-lucide="copy" class="w-4 h-4 text-amber-400 shrink-0"></i>
+                </button>
+
+                <button
+                  type="button"
+                  data-copy-phone="9443371979"
+                  class="copy-phone-btn flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-slate-900/90 hover:bg-slate-700 border border-slate-700 text-left transition-colors"
+                >
+                  <div>
+                    <div class="text-[11px] text-slate-400" data-phone-label="2">தொடர்பு எண் 2</div>
+                    <div class="text-sm font-extrabold text-white tracking-wide">94433 71979</div>
+                  </div>
+                  <i data-lucide="copy" class="w-4 h-4 text-amber-400 shrink-0"></i>
+                </button>
+
+                <button
+                  type="button"
+                  data-copy-phone="9500320029"
+                  class="copy-phone-btn sm:col-span-2 flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-slate-900/90 hover:bg-slate-700 border border-slate-700 text-left transition-colors"
+                >
+                  <div>
+                    <div class="text-[11px] text-slate-400" data-phone-label="3">தொடர்பு எண் 3</div>
+                    <div class="text-sm font-extrabold text-white tracking-wide">95003 20029</div>
+                  </div>
+                  <i data-lucide="copy" class="w-4 h-4 text-amber-400 shrink-0"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Courses & RTO Services Section -->
+  <section id="courses" class="py-14 sm:py-18 max-w-6xl mx-auto px-4 sm:px-6">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+      <div>
+        <span id="coursesEyebrow" class="text-xs font-extrabold uppercase tracking-wider text-amber-600">எங்கள் சேவைகள்</span>
+        <h2 id="coursesTitle" class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">
+          ஓட்டுநர் பயிற்சி & RTO சேவைகள்
+        </h2>
+        <p id="coursesSubtitle" class="text-slate-600 text-sm sm:text-base mt-1.5 max-w-2xl">
+          புதியதாக கற்றுக்கொள்பவர்கள் முதல் அனைத்து RTO ஆவணப் பணிகள் வரை முழுமையான வழிகாட்டுதல்.
+        </p>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="inline-flex p-1 rounded-xl bg-slate-200/80 self-start md:self-auto" role="tablist" aria-label="Service filters">
+        <button type="button" data-filter="all" class="service-filter-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-bold transition-all bg-white text-slate-900 shadow-sm">
+          அனைத்தும் (6)
+        </button>
+        <button type="button" data-filter="training" class="service-filter-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-bold transition-all text-slate-600 hover:text-slate-900">
+          பயிற்சிகள்
+        </button>
+        <button type="button" data-filter="rto" class="service-filter-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-bold transition-all text-slate-600 hover:text-slate-900">
+          RTO சேவைகள்
+        </button>
+      </div>
+    </div>
+
+    <!-- Dynamic Service Cards Grid -->
+    <div id="servicesGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+  </section>
+
+  <!-- Interactive Document Readiness Checklist -->
+  <section id="checklist" class="py-14 bg-white border-y border-slate-200">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-2xl mx-auto mb-8">
+        <span id="checklistEyebrow" class="text-xs font-extrabold uppercase tracking-wider text-amber-600">முன்னேற்பாடு</span>
+        <h2 id="checklistTitle" class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">
+          தேவையான ஆவணங்கள் சரிபார்ப்புப் பட்டியல்
+        </h2>
+        <p id="checklistSubtitle" class="text-slate-600 text-sm sm:text-base mt-2">
+          நீங்கள் விண்ணப்பிக்க விரும்பும் சேவையைத் தேர்ந்தெடுத்து, உங்களிடம் உள்ள ஆவணங்களை டிக் (✓) செய்து சரிபார்க்கவும்.
+        </p>
+      </div>
+
+      <!-- Checklist Category Tabs -->
+      <div class="flex flex-wrap justify-center gap-2 mb-6">
+        <button type="button" data-checklist-tab="new_license" class="checklist-tab-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold border transition-all bg-slate-900 text-white border-slate-900">
+          புதிய LLR / DL
+        </button>
+        <button type="button" data-checklist-tab="renewal" class="checklist-tab-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold border transition-all bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100">
+          உரிமம் புதுப்பித்தல்
+        </button>
+        <button type="button" data-checklist-tab="rto_fc" class="checklist-tab-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold border transition-all bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100">
+          பெயர் மாற்றம் & FC
+        </button>
+      </div>
+
+      <!-- Checklist Card -->
+      <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5 sm:p-7 shadow-sm">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 mb-5 border-b border-slate-200">
+          <div>
+            <h3 id="checklistActiveHeading" class="text-lg font-extrabold text-slate-900"></h3>
+            <p id="checklistProgressText" class="text-xs sm:text-sm font-semibold text-amber-700 mt-0.5"></p>
+          </div>
+          <button
+            id="resetChecklistBtn"
+            type="button"
+            class="self-start sm:self-auto px-3 py-1.5 rounded-lg text-xs font-bold text-slate-600 hover:text-slate-900 hover:bg-slate-200/70 transition-colors flex items-center gap-1.5"
+          >
+            <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>
+            <span id="resetChecklistLabel">மீட்டமை</span>
+          </button>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="w-full h-2.5 bg-slate-200 rounded-full overflow-hidden mb-5">
+          <div id="checklistProgressBar" class="h-full bg-amber-500 rounded-full transition-all duration-300" style="width: 0%;"></div>
+        </div>
+
+        <!-- Checklist Items -->
+        <div id="checklistItems" class="grid sm:grid-cols-2 gap-3"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Enrollment & Enquiry Section -->
+  <section id="enroll" class="py-14 sm:py-18 max-w-6xl mx-auto px-4 sm:px-6">
+    <div class="grid lg:grid-cols-12 gap-8 items-start">
+      <!-- Left Info -->
+      <div class="lg:col-span-5 space-y-5">
+        <div>
+          <span id="enrollEyebrow" class="text-xs font-extrabold uppercase tracking-wider text-amber-600">ஆன்லைன் பதிவு</span>
+          <h2 id="enrollTitle" class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">
+            பயிற்சி அல்லது RTO சேவைக்கு விசாரிக்கவும்
+          </h2>
+          <p id="enrollSubtitle" class="text-slate-600 text-sm sm:text-base mt-2 leading-relaxed">
+            கீழே உள்ள படிவத்தை நிரப்பி அனுப்பவும். உடனடியாக உங்கள் விவரங்களை WhatsApp வழியாக நேரடியாக எங்களுக்கு அனுப்பலாம் அல்லது நாங்கள் உங்களைத் தொடர்பு கொள்வோம்.
+          </p>
+        </div>
+
+        <div class="bg-slate-900 text-white rounded-2xl p-5 space-y-4 shadow-lg">
+          <h3 id="enrollStepsTitle" class="text-sm font-extrabold uppercase tracking-wider text-amber-400">
+            எளிமையான 3 படிகள்
+          </h3>
+          <ol class="space-y-3 text-sm text-slate-200">
+            <li class="flex items-start gap-3">
+              <span class="w-6 h-6 rounded-full bg-amber-500 text-slate-950 font-extrabold text-xs flex items-center justify-center shrink-0 mt-0.5">1</span>
+              <span id="enrollStep1">உங்களுக்குத் தேவையான பயிற்சி அல்லது RTO சேவையைத் தேர்ந்தெடுக்கவும்.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-6 h-6 rounded-full bg-amber-500 text-slate-950 font-extrabold text-xs flex items-center justify-center shrink-0 mt-0.5">2</span>
+              <span id="enrollStep2">உங்களுக்கு வசதியான பயிற்சி நேரத்தை (காலை / மதியம் / மாலை) குறிப்பிடவும்.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-6 h-6 rounded-full bg-amber-500 text-slate-950 font-extrabold text-xs flex items-center justify-center shrink-0 mt-0.5">3</span>
+              <span id="enrollStep3">விவரங்களை உறுதி செய்து WhatsApp அல்லது தொலைபேசி மூலம் கட்டண விவரங்களைப் பெறுங்கள்.</span>
+            </li>
+          </ol>
+        </div>
+      </div>
+
+      <!-- Right Form Card -->
+      <div class="lg:col-span-7">
+        <div class="bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 shadow-sm">
+          <form id="enrollForm" class="space-y-4" novalidate>
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="inputName" id="labelName" class="block text-sm font-bold text-slate-800 mb-1.5">முழு பெயர் *</label>
+                <input
+                  id="inputName"
+                  type="text"
+                  required
+                  placeholder="உங்கள் பெயர்"
+                  class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-amber-500 focus:ring-2 focus:ring-amber-200 outline-none text-sm transition-all"
+                />
+                <p id="errorName" class="hidden text-xs font-semibold text-rose-600 mt-1"></p>
+              </div>
+
+              <div>
+                <label for="inputPhone" id="labelPhone" class="block text-sm font-bold text-slate-800 mb-1.5">மொபைல் எண் *</label>
+                <input
+                  id="inputPhone"
+                  type="tel"
+                  required
+                  maxlength="10"
+                  placeholder="10 இலக்க எண்"
+                  class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-amber-500 focus:ring-2 focus:ring-amber-200 outline-none text-sm transition-all"
+                />
+                <p id="errorPhone" class="hidden text-xs font-semibold text-rose-600 mt-1"></p>
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="inputService" id="labelService" class="block text-sm font-bold text-slate-800 mb-1.5">தேவையான சேவை *</label>
+                <select
+                  id="inputService"
+                  class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white focus:border-amber-500 focus:ring-2 focus:ring-amber-200 outline-none text-sm transition-all"
+                ></select>
+              </div>
+
+              <div>
+                <label for="inputTiming" id="labelTiming" class="block text-sm font-bold text-slate-800 mb-1.5">விரும்பும் நேரம்</label>
+                <select
+                  id="inputTiming"
+                  class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white focus:border-amber-500 focus:ring-2 focus:ring-amber-200 outline-none text-sm transition-all"
+                ></select>
+              </div>
+            </div>
+
+            <div>
+              <label for="inputMessage" id="labelMessage" class="block text-sm font-bold text-slate-800 mb-1.5">கூடுதல் விவரம் (விருப்பத்திற்குரியது)</label>
+              <textarea
+                id="inputMessage"
+                rows="3"
+                placeholder="உங்களுக்கு ஏதேனும் கேள்விகள் இருந்தால் இங்கே குறிப்பிடவும்..."
+                class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-amber-500 focus:ring-2 focus:ring-amber-200 outline-none text-sm transition-all resize-none"
+              ></textarea>
+            </div>
+
+            <button
+              type="submit"
+              id="submitBtn"
+              class="w-full py-3.5 px-5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-sm sm:text-base shadow-md transition-all flex items-center justify-center gap-2"
+            >
+              <i data-lucide="send" class="w-4 h-4"></i>
+              <span id="submitBtnText">விவரங்களைச் சமர்ப்பிக்கவும்</span>
+            </button>
+          </form>
+
+          <!-- Enquiry Confirmation Panel (Hidden until user submits) -->
+          <div id="enquiryResult" class="hidden mt-6 p-5 rounded-2xl bg-emerald-50 border border-emerald-200 space-y-4 fade-in">
+            <div class="flex items-start gap-3">
+              <div class="w-9 h-9 rounded-full bg-emerald-600 text-white flex items-center justify-center shrink-0">
+                <i data-lucide="check" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h3 id="resultHeading" class="text-base font-extrabold text-emerald-950"></h3>
+                <p id="resultSubtext" class="text-xs sm:text-sm text-emerald-800 mt-0.5"></p>
+              </div>
+            </div>
+
+            <div id="resultSummaryBox" class="bg-white rounded-xl p-3.5 border border-emerald-200 text-xs sm:text-sm text-slate-700 space-y-1"></div>
+
+            <div class="flex flex-wrap gap-2.5">
+              <a
+                id="whatsappShareLink"
+                href="https://wa.me/919944137941"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs sm:text-sm transition-colors"
+              >
+                <i data-lucide="message-circle" class="w-4 h-4"></i>
+                <span id="whatsappShareLabel">WhatsApp-இல் அனுப்பவும்</span>
+              </a>
+
+              <button
+                id="copySummaryBtn"
+                type="button"
+                class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white hover:bg-slate-100 border border-slate-300 text-slate-800 font-bold text-xs sm:text-sm transition-colors"
+              >
+                <i data-lucide="copy" class="w-4 h-4"></i>
+                <span id="copySummaryLabel">விவரங்களை நகலெடு</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section id="faq" class="py-14 bg-white border-t border-slate-200">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6">
+      <div class="text-center mb-8">
+        <span id="faqEyebrow" class="text-xs font-extrabold uppercase tracking-wider text-amber-600">அடிக்கடி கேட்கப்படும் கேள்விகள்</span>
+        <h2 id="faqTitle" class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">
+          உங்கள் சந்தேகங்களுக்கான பதில்கள்
+        </h2>
+      </div>
+
+      <div id="faqList" class="space-y-3"></div>
+    </div>
+  </section>
+
+  <!-- Contact & Location Section -->
+  <section id="contact" class="py-14 bg-slate-900 text-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="grid md:grid-cols-12 gap-8 items-start">
+        <div class="md:col-span-7 space-y-5">
+          <div>
+            <span id="contactEyebrow" class="text-xs font-extrabold uppercase tracking-wider text-amber-400">தொடர்பு கொள்ள</span>
+            <h2 id="contactTitle" class="text-2xl sm:text-3xl font-extrabold text-white mt-1">
+              ஸ்ரீ அழகு நாச்சியம்மன் ஓட்டுநர் பயிற்சி பள்ளி
+            </h2>
+            <p class="text-slate-400 text-sm mt-1">Shri Alagu Natchi Amman Driving School</p>
+          </div>
+
+          <div class="space-y-4">
+            <div class="flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center shrink-0">
+                <i data-lucide="map-pin" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <div id="addressLabel" class="text-xs font-bold uppercase tracking-wider text-slate-400">முகவரி</div>
+                <p id="addressText" class="text-sm sm:text-base text-slate-100 mt-0.5 leading-relaxed">
+                  236A, ஆனைமலை மெயின் ரோடு, சாளையூர், உடுமலைப்பேட்டை – 642122, தமிழ்நாடு.
+                </p>
+                <a
+                  href="https://maps.app.goo.gl/toM7jqfZgtz65X3z9"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-amber-400 hover:text-amber-300 mt-2"
+                >
+                  <i data-lucide="external-link" class="w-4 h-4"></i>
+                  <span id="openMapsLabel">Google Maps-இல் பார்க்க</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-sky-500/15 text-sky-400 flex items-center justify-center shrink-0">
+                <i data-lucide="clock" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <div id="hoursLabel" class="text-xs font-bold uppercase tracking-wider text-slate-400">பயிற்சி நேரம்</div>
+                <p id="hoursText" class="text-sm sm:text-base text-slate-100 mt-0.5">
+                  திங்கள் முதல் ஞாயிறு வரை – உங்களுக்கு வசதியான நேரங்களில் பயிற்சி (நெகிழ்வான நேரம்)
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Direct Call & WhatsApp Box -->
+        <div class="md:col-span-5 bg-slate-800 border border-slate-700 rounded-2xl p-6 space-y-4">
+          <h3 id="directContactTitle" class="text-lg font-extrabold text-white">நேரடியாக அழைக்க</h3>
+          <p id="directContactDesc" class="text-xs sm:text-sm text-slate-300">
+            கட்டண விவரங்கள், புதிய பேட்ச் நேரம் மற்றும் RTO சேவைகளுக்கு கீழே உள்ள எண்களில் தொடர்பு கொள்ளவும்.
+          </p>
+
+          <div class="space-y-2.5">
+            <a href="tel:+919944137941" class="flex items-center justify-between px-4 py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold transition-colors">
+              <span class="flex items-center gap-2.5">
+                <i data-lucide="phone-call" class="w-4 h-4"></i>
+                <span>+91 99441 37941</span>
+              </span>
+              <span class="text-xs font-bold uppercase" data-call-now>அழைக்க</span>
+            </a>
+
+            <a href="tel:+919443371979" class="flex items-center justify-between px-4 py-3 rounded-xl bg-slate-700 hover:bg-slate-600 text-white font-extrabold transition-colors">
+              <span class="flex items-center gap-2.5">
+                <i data-lucide="phone" class="w-4 h-4 text-amber-400"></i>
+                <span>+91 94433 71979</span>
+              </span>
+              <span class="text-xs font-bold uppercase text-amber-300" data-call-now>அழைக்க</span>
+            </a>
+
+            <a href="tel:+919500320029" class="flex items-center justify-between px-4 py-3 rounded-xl bg-slate-700 hover:bg-slate-600 text-white font-extrabold transition-colors">
+              <span class="flex items-center gap-2.5">
+                <i data-lucide="phone" class="w-4 h-4 text-amber-400"></i>
+                <span>+91 95003 20029</span>
+              </span>
+              <span class="text-xs font-bold uppercase text-amber-300" data-call-now>அழைக்க</span>
+            </a>
+
+            <a
+              href="https://wa.me/919944137941"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="flex items-center justify-center gap-2 w-full px-4 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm transition-colors"
+            >
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              <span id="contactWhatsappLabel">WhatsApp செய்தி அனுப்ப</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-10 pt-6 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400">
+        <p id="footerCopy">© 2026 Shri Alagu Natchi Amman Driving School. அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை.</p>
+        <div class="flex items-center gap-4">
+          <a href="#home" id="footerHome" class="hover:text-white transition-colors">முகப்பு</a>
+          <a href="#courses" id="footerCourses" class="hover:text-white transition-colors">சேவைகள்</a>
+          <a href="#enroll" id="footerEnroll" class="hover:text-white transition-colors">சேர்க்கை</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Toast Notification -->
+  <div
+    id="toast"
+    role="status"
+    aria-live="polite"
+    class="fixed bottom-5 right-5 z-50 hidden items-center gap-2.5 px-4 py-3 rounded-xl bg-slate-900 text-white text-sm font-semibold shadow-xl border border-slate-700 fade-in"
+  >
+    <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i>
+    <span id="toastText"></span>
+  </div>
+
+  <script>
+    const translations = {
+      ta: {
+        brandTitle: 'ஸ்ரீ அழகு நாச்சியம்மன்',
+        brandSubtitle: 'ஓட்டுநர் பயிற்சி பள்ளி • சாளையூர், உடுமலைப்பேட்டை',
+        navCourses: 'பயிற்சிகள்',
+        navChecklist: 'ஆவணங்கள்',
+        navEnroll: 'சேர்க்கை',
+        navFaq: 'கேள்விகள்',
+        navContact: 'தொடர்பு',
+        langToggleLabel: 'English',
+        heroBadge: 'பாதுகாப்பான பயிற்சி • அனைத்து RTO சேவைகள்',
+        heroTitle: 'நம்பிக்கையுடன் வாகனம் ஓட்டக் கற்றுக்கொள்ளுங்கள்',
+        heroDesc: 'ஸ்ரீ அழகு நாச்சியம்மன் ஓட்டுநர் பயிற்சி பள்ளியில் கார் மற்றும் இருசக்கர வாகனப் பயிற்சி, LLR / நிரந்தர ஓட்டுநர் உரிமம் (DL), உரிமம் புதுப்பித்தல், வாகன பெயர் மாற்றம் மற்றும் FC உள்ளிட்ட அனைத்து RTO சேவைகளையும் ஒரே இடத்தில் பெறுங்கள்.',
+        heroCtaPrimaryText: 'இப்போதே சேரவும் / விசாரிக்கவும்',
+        heroCtaWhatsappText: 'WhatsApp மூலம் பேச',
+        statRatingLabel: 'Justdial மதிப்பீடு',
+        statTimingTitle: 'நெகிழ்வான நேரம்',
+        statTimingLabel: 'திங்கள் – ஞாயிறு பயிற்சி',
+        statLocationTitle: 'சாளையூர், உடுமலைப்பேட்டை',
+        statLocationLabel: 'ஆனைமலை மெயின் ரோடு',
+        heroCardHeading: 'நேரடி தொடர்பு எண்கள்',
+        heroCardStatus: 'திறந்துள்ளது',
+        phoneLabel1: 'தொடர்பு எண் 1',
+        phoneLabel2: 'தொடர்பு எண் 2',
+        phoneLabel3: 'தொடர்பு எண் 3',
+        coursesEyebrow: 'எங்கள் சேவைகள்',
+        coursesTitle: 'ஓட்டுநர் பயிற்சி & RTO சேவைகள்',
+        coursesSubtitle: 'புதியதாக கற்றுக்கொள்பவர்கள் முதல் அனைத்து RTO ஆவணப் பணிகள் வரை முழுமையான வழிகாட்டுதல்.',
+        filterAll: 'அனைத்தும் (6)',
+        filterTraining: 'பயிற்சிகள் (2)',
+        filterRto: 'RTO சேவைகள் (4)',
+        callForFee: 'கட்டண விவரங்களுக்கு அழைக்கவும்',
+        selectServiceBtn: 'இந்த சேவையைத் தேர்ந்தெடு',
+        checklistEyebrow: 'முன்னேற்பாடு',
+        checklistTitle: 'தேவையான ஆவணங்கள் சரிபார்ப்புப் பட்டியல்',
+        checklistSubtitle: 'நீங்கள் விண்ணப்பிக்க விரும்பும் சேவையைத் தேர்ந்தெடுத்து, உங்களிடம் உள்ள ஆவணங்களை டிக் (✓) செய்து சரிபார்க்கவும்.',
+        tabNewLicense: 'புதிய LLR / DL',
+        tabRenewal: 'உரிமம் புதுப்பித்தல்',
+        tabRtoFc: 'பெயர் மாற்றம் & FC',
+        resetChecklistLabel: 'மீட்டமை',
+        progressTemplate: (done, total) => `${done} / ${total} ஆவணங்கள் தயார் நிலையில் உள்ளன`,
+        enrollEyebrow: 'ஆன்லைன் பதிவு',
+        enrollTitle: 'பயிற்சி அல்லது RTO சேவைக்கு விசாரிக்கவும்',
+        enrollSubtitle: 'கீழே உள்ள படிவத்தை நிரப்பி அனுப்பவும். உடனடியாக உங்கள் விவரங்களை WhatsApp வழியாக நேரடியாக எங்களுக்கு அனுப்பலாம் அல்லது நாங்கள் உங்களைத் தொடர்பு கொள்வோம்.',
+        enrollStepsTitle: 'எளிமையான 3 படிகள்',
+        enrollStep1: 'உங்களுக்குத் தேவையான பயிற்சி அல்லது RTO சேவையைத் தேர்ந்தெடுக்கவும்.',
+        enrollStep2: 'உங்களுக்கு வசதியான பயிற்சி நேரத்தை (காலை / மதியம் / மாலை) குறிப்பிடவும்.',
+        enrollStep3: 'விவரங்களை உறுதி செய்து WhatsApp அல்லது தொலைபேசி மூலம் கட்டண விவரங்களைப் பெறுங்கள்.',
+        labelName: 'முழு பெயர் *',
+        placeholderName: 'உங்கள் பெயர்',
+        labelPhone: 'மொபைல் எண் *',
+        placeholderPhone: '10 இலக்க எண்',
+        labelService: 'தேவையான சேவை *',
+        labelTiming: 'விரும்பும் நேரம்',
+        labelMessage: 'கூடுதல் விவரம் (விருப்பத்திற்குரியது)',
+        placeholderMessage: 'உங்களுக்கு ஏதேனும் கேள்விகள் இருந்தால் இங்கே குறிப்பிடவும்...',
+        submitBtnText: 'விவரங்களைச் சமர்ப்பிக்கவும்',
+        errorName: 'தயவுசெய்து உங்கள் பெயரை உள்ளிடவும்.',
+        errorPhone: 'தயவுசெய்து சரியான 10 இலக்க மொபைல் எண்ணை உள்ளிடவும்.',
+        resultHeading: 'உங்கள் விசாரணை பதிவு செய்யப்பட்டது!',
+        resultSubtext: 'விரைவான பதிலுக்கு கீழே உள்ள WhatsApp பொத்தானை அழுத்தி விவரங்களை நேரடியாக அனுப்பவும்.',
+        whatsappShareLabel: 'WhatsApp-இல் அனுப்பவும்',
+        copySummaryLabel: 'விவரங்களை நகலெடு',
+        faqEyebrow: 'அடிக்கடி கேட்கப்படும் கேள்விகள்',
+        faqTitle: 'உங்கள் சந்தேகங்களுக்கான பதில்கள்',
+        contactEyebrow: 'தொடர்பு கொள்ள',
+        contactTitle: 'ஸ்ரீ அழகு நாச்சியம்மன் ஓட்டுநர் பயிற்சி பள்ளி',
+        addressLabel: 'முகவரி',
+        addressText: '236A, ஆனைமலை மெயின் ரோடு, சாளையூர், உடுமலைபேட்டை– 642122, தமிழ்நாடு.',
+        openMapsLabel: 'Google Maps-இல் பார்க்க',
+        hoursLabel: 'பயிற்சி நேரம்',
+        hoursText: 'திங்கள் முதல் ஞாயிறு வரை – உங்களுக்கு வசதியான நேரங்களில் பயிற்சி (நெகிழ்வான நேரம்)',
+        directContactTitle: 'நேரடியாக அழைக்க',
+        directContactDesc: 'கட்டண விவரங்கள், புதிய பேட்ச் நேரம் மற்றும் RTO சேவைகளுக்கு கீழே உள்ள எண்களில் தொடர்பு கொள்ளவும்.',
+        callNow: 'அழைக்க',
+        contactWhatsappLabel: 'WhatsApp செய்தி அனுப்ப',
+        footerCopy: '© 2026 ஸ்ரீ அழகு நாச்சியம்மன் ஓட்டுநர் பயிற்சி பள்ளி. அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை.',
+        footerHome: 'முகப்பு',
+        footerCourses: 'சேவைகள்',
+        footerEnroll: 'சேர்க்கை',
+        toastCopiedPhone: (num) => `${num} நகலெடுக்கப்பட்டது`,
+        toastCopiedSummary: 'விசாரணை விவரங்கள் நகலெடுக்கப்பட்டன',
+        toastServiceSelected: (name) => `${name} தேர்ந்தெடுக்கப்பட்டது`,
+        toastSubmitted: 'உங்கள் விசாரணை தயார் நிலையில் உள்ளது!',
+        timings: [
+          { id: 'morning', label: 'காலை (Morning)' },
+          { id: 'afternoon', label: 'மதியம் (Afternoon)' },
+          { id: 'evening', label: 'மாலை (Evening)' },
+          { id: 'flexible', label: 'எந்த நேரமும் வசதி (Flexible)' }
+        ],
+        services: [
+          {
+            id: 'car_training',
+            category: 'training',
+            icon: 'car',
+            badge: 'பயிற்சி',
+            title: 'கார் ஓட்டுநர் பயிற்சி',
+            desc: 'ஆரம்ப நிலை முதல் மேம்பட்ட நிலை வரை முழுமையான கார் பயிற்சி. பார்க்கிங், நெடுஞ்சாலை ஓட்டுதல், போக்குவரத்து விதிகள் மற்றும் அவசர காலக் கட்டுப்பாடு.',
+            points: ['பார்க்கிங் & ரிவர்ஸ் பயிற்சி', 'நெடுஞ்சாலை & நகரப் பயிற்சி', 'RTO ஓட்டுநர் தேர்வு தயாரிப்பு']
+          },
+          {
+            id: 'bike_training',
+            category: 'training',
+            icon: 'bike',
+            badge: 'பயிற்சி',
+            title: 'இருசக்கர வாகனப் பயிற்சி',
+            desc: 'கியர் மற்றும் கியர்லெஸ் (ஸ்கூட்டர் & பைக்) இருசக்கர வாகனங்களுக்கு பாதுகாப்பான சமநிலை, சாலை விதிகள் மற்றும் டிராக் தேர்வுப் பயிற்சி.',
+            points: ['பைக் & ஸ்கூட்டர் பயிற்சி', '8-வடிவ டிராக் பயிற்சி', 'சாலைப் பாதுகாப்பு வழிகாட்டுதல்']
+          },
+          {
+            id: 'llr_dl',
+            category: 'rto',
+            icon: 'id-card',
+            badge: 'RTO சேவை',
+            title: 'LLR & நிரந்தர உரிமம் (DL)',
+            desc: 'புதிய பழகுநர் உரிமம் (LLR) மற்றும் நிரந்தர ஓட்டுநர் உரிமம் (DL) விண்ணப்பம், ஸ்லாட் முன்பதிவு மற்றும் தேர்வு வழிகாட்டுதல்.',
+            points: ['ஆன்லைன் விண்ணப்ப உதவி', 'LLR & DL தேர்வு வழிகாட்டுதல்', 'ஆவண சரிபார்ப்பு']
+          },
+          {
+            id: 'renewal',
+            category: 'rto',
+            icon: 'refresh-cw',
+            badge: 'RTO சேவை',
+            title: 'உரிமம் புதுப்பித்தல் (Renewal)',
+            desc: 'காலாவதியான அல்லது காலாவதியாக உள்ள ஓட்டுநர் உரிமத்தை எளிதாகவும் விரைவாகவும் புதுப்பிக்க முழுமையான ஆலோசனை மற்றும் சேவை.',
+            points: ['தனிநபர் & போக்குவரத்து உரிமம்', 'படிவம் நிரப்புதல் உதவி', 'விரைவான RTO செயல்முறை']
+          },
+          {
+            id: 'name_transfer_fc',
+            category: 'rto',
+            icon: 'file-check-2',
+            badge: 'RTO சேவை',
+            title: 'பெயர் மாற்றம் & FC சேவை',
+            desc: 'பழைய வாகனங்களை வாங்கும்போது அல்லது விற்கும்போது வாகன பெயர் மாற்றம் மற்றும் தகுதிச் சான்றிதழ் (Fitness Certificate - FC) புதுப்பித்தல்.',
+            points: ['RC பெயர் மாற்றம் (Name Transfer)', 'வாகன FC புதுப்பித்தல்', 'ஆவணத் தயாரிப்பு உதவி']
+          },
+          {
+            id: 'all_rto',
+            category: 'rto',
+            icon: 'building-2',
+            badge: 'RTO சேவை',
+            title: 'அனைத்து RTO ஆலோசனைகள்',
+            desc: 'ஓட்டுநர் உரிமம் மற்றும் வாகனப் பதிவு தொடர்பான அனைத்து RTO அலுவலகப் பணிகளுக்கும் நம்பகமான வழிகாட்டுதல்.',
+            points: ['முகவரி மாற்றம் & நகல் உரிமம்', 'வாகன ஆவண ஆலோசனை', 'நேரடி வழிகாட்டுதல்']
+          }
+        ],
+        checklists: {
+          new_license: {
+            heading: 'புதிய LLR / நிரந்தர ஓட்டுநர் உரிமத்திற்குத் தேவையானவை',
+            items: [
+              { id: 'nl_1', title: 'ஆதார் அட்டை (Aadhaar Card)', note: 'முகவரி மற்றும் அடையாளச் சான்று' },
+              { id: 'nl_2', title: 'வயதுச் சான்று (Age Proof)', note: 'பிறப்பு சான்றிதழ் / பள்ளி மாற்றுச் சான்றிதழ் / பான் கார்டு' },
+              { id: 'nl_3', title: 'பாஸ்போர்ட் அளவு புகைப்படங்கள்', note: 'சமீபத்தில் எடுத்த 4 புகைப்படங்கள்' },
+              { id: 'nl_4', title: 'இரத்த வகை விவரம் (Blood Group)', note: 'விண்ணப்பத்தில் குறிப்பிடத் தேவை' }
+            ]
+          },
+          renewal: {
+            heading: 'ஓட்டுநர் உரிமம் புதுப்பித்தலுக்குத் தேவையானவை',
+            items: [
+              { id: 'rn_1', title: 'அசல் ஓட்டுநர் உரிமம் (Original DL)', note: 'தற்போதைய உரிம அட்டை' },
+              { id: 'rn_2', title: 'ஆதார் அட்டை நகல்', note: 'முகவரி உறுதிப்பாட்டிற்கு' },
+              { id: 'rn_3', title: 'பாஸ்போர்ட் அளவு புகைப்படங்கள்', note: 'சமீபத்திய 2–4 புகைப்படங்கள்' },
+              { id: 'rn_4', title: 'மருத்துவச் சான்றிதழ் (Form 1A)', note: '40 வயதுக்கு மேற்பட்டவர்களுக்கு அவசியம்' }
+            ]
+          },
+          rto_fc: {
+            heading: 'வாகன பெயர் மாற்றம் & FC புதுப்பித்தலுக்குத் தேவையானவை',
+            items: [
+              { id: 'fc_1', title: 'அசல் RC புத்தகம் / கார்டு', note: 'வாகனப் பதிவுச் சான்றிதழ்' },
+              { id: 'fc_2', title: 'நடப்பு காப்பீடு (Valid Insurance)', note: 'காலாவதியாகாத இன்சூரன்ஸ் நகல்' },
+              { id: 'fc_3', title: 'புகைப் பரிசோதனைச் சான்று (PUC)', note: 'செல்லுபடியாகும் மாசுக் கட்டுப்பாட்டுச் சான்று' },
+              { id: 'fc_4', title: 'வாங்குபவர் & விற்பவர் அடையாளச் சான்று', note: 'ஆதார் நகல் மற்றும் புகைப்படங்கள்' }
+            ]
+          }
+        },
+        faqs: [
+          {
+            q: 'எந்த நேரங்களில் ஓட்டுநர் பயிற்சி நடைபெறும்?',
+            a: 'திங்கள் முதல் ஞாயிறு வரை உங்களுக்கு வசதியான நேரங்களில் (காலை, மதியம் அல்லது மாலை) பயிற்சி வழங்கப்படுகிறது. உங்கள் நேரத்திற்கு ஏற்ப பேட்ச் ஒதுக்கப்படும்.'
+          },
+          {
+            q: 'கார் மற்றும் பைக் இரண்டிற்கும் ஒரே நேரத்தில் LLR / DL பெற முடியுமா?',
+            a: 'ஆம், இருசக்கர வாகனம் (MCWG) மற்றும் நான்கு சக்கர வாகனம் (LMV) இரண்டிற்கும் இணைந்த உரிமம் பெற முழுமையான பயிற்சியும் RTO வழிகாட்டுதலும் வழங்கப்படும்.'
+          },
+          {
+            q: 'பயிற்சி எடுக்காமல் RTO சேவைகள் மட்டும் பெற முடியுமா?',
+            a: 'கட்டாயம் முடியும். உரிமம் புதுப்பித்தல், வாகன பெயர் மாற்றம், FC புதுப்பித்தல் போன்ற அனைத்து RTO சேவைகளையும் தனியாகப் பெறலாம்.'
+          },
+          {
+            q: 'பயிற்சி கட்டணம் எவ்வளவு? எப்படி தெரிந்துகொள்வது?',
+            a: 'பயிற்சி வகை மற்றும் RTO சேவையைப் பொறுத்து கட்டணம் மாறுபடும். துல்லியமான கட்டண விவரங்களுக்கு 99441 37941, 94433 71979 அல்லது 95003 20029 என்ற எண்களை அழைக்கவும்.'
+          }
+        ]
+      },
+      en: {
+        brandTitle: 'Shri Alagu Natchi Amman',
+        brandSubtitle: 'Driving School • Salaiyur, Udumalpet',
+        navCourses: 'Courses',
+        navChecklist: 'Documents',
+        navEnroll: 'Enroll',
+        navFaq: 'FAQ',
+        navContact: 'Contact',
+        langToggleLabel: 'தமிழ்',
+        heroBadge: 'Safe Driving Training • Complete RTO Services',
+        heroTitle: 'Learn to Drive with Confidence & Safety',
+        heroDesc: 'At Shri Alagu Natchi Amman Driving School, get comprehensive car and two-wheeler training along with end-to-end LLR & Permanent License (DL), License Renewal, Vehicle Name Transfer, Fitness Certificate (FC), and RTO consultancy services.',
+        heroCtaPrimaryText: 'Enroll / Enquire Now',
+        heroCtaWhatsappText: 'Chat on WhatsApp',
+        statRatingLabel: 'Justdial Rating',
+        statTimingTitle: 'Flexible Timings',
+        statTimingLabel: 'Mon – Sun Scheduling',
+        statLocationTitle: 'Salaiyur, Udumalpet',
+        statLocationLabel: 'Anaimalai Main Road',
+        heroCardHeading: 'Direct Contact Numbers',
+        heroCardStatus: 'Open',
+        phoneLabel1: 'Phone 1',
+        phoneLabel2: 'Phone 2',
+        phoneLabel3: 'Phone 3',
+        coursesEyebrow: 'Our Services',
+        coursesTitle: 'Driving Courses & RTO Services',
+        coursesSubtitle: 'Structured hands-on training for beginners and complete documentation support for all RTO needs.',
+        filterAll: 'All (6)',
+        filterTraining: 'Training (2)',
+        filterRto: 'RTO Services (4)',
+        callForFee: 'Call for Fee Details',
+        selectServiceBtn: 'Select This Service',
+        checklistEyebrow: 'Be Prepared',
+        checklistTitle: 'Required Documents Checklist',
+        checklistSubtitle: 'Choose your service category and check off the documents you already have ready.',
+        tabNewLicense: 'New LLR / DL',
+        tabRenewal: 'License Renewal',
+        tabRtoFc: 'Name Transfer & FC',
+        resetChecklistLabel: 'Reset',
+        progressTemplate: (done, total) => `${done} of ${total} documents ready`,
+        enrollEyebrow: 'Quick Enquiry',
+        enrollTitle: 'Book Your Training or RTO Service',
+        enrollSubtitle: 'Fill out the quick form below to generate a ready-to-send WhatsApp enquiry or request a callback from our team.',
+        enrollStepsTitle: 'Simple 3-Step Process',
+        enrollStep1: 'Select the driving course or RTO service you need.',
+        enrollStep2: 'Choose your preferred training slot (Morning / Afternoon / Evening).',
+        enrollStep3: 'Submit and send directly via WhatsApp or call us for fee and batch details.',
+        labelName: 'Full Name *',
+        placeholderName: 'Enter your name',
+        labelPhone: 'Mobile Number *',
+        placeholderPhone: '10-digit mobile number',
+        labelService: 'Service Required *',
+        labelTiming: 'Preferred Timing',
+        labelMessage: 'Additional Notes (Optional)',
+        placeholderMessage: 'Share any questions or preferred start date...',
+        submitBtnText: 'Submit Enquiry',
+        errorName: 'Please enter your full name.',
+        errorPhone: 'Please enter a valid 10-digit mobile number.',
+        resultHeading: 'Your Enquiry is Ready!',
+        resultSubtext: 'Tap the WhatsApp button below to send your details directly to our office for a fast response.',
+        whatsappShareLabel: 'Send via WhatsApp',
+        copySummaryLabel: 'Copy Details',
+        faqEyebrow: 'Frequently Asked Questions',
+        faqTitle: 'Quick Answers Before You Start',
+        contactEyebrow: 'Get in Touch',
+        contactTitle: 'Shri Alagu Natchi Amman Driving School',
+        addressLabel: 'Address',
+        addressText: '236A, Anaimalai Main Road, Salaiyur, , Udumalpet – 642122, Tamil Nadu.',
+        openMapsLabel: 'Open in Google Maps',
+        hoursLabel: 'Hours',
+        hoursText: 'Monday to Sunday – Flexible training schedules available',
+        directContactTitle: 'Call Us Directly',
+        directContactDesc: 'Reach out on either number below for course fees, batch timings, or RTO documentation help.',
+        callNow: 'Call',
+        contactWhatsappLabel: 'Message on WhatsApp',
+        footerCopy: '© 2026 Shri Alagu Natchi Amman Driving School. All rights reserved.',
+        footerHome: 'Home',
+        footerCourses: 'Services',
+        footerEnroll: 'Enroll',
+        toastCopiedPhone: (num) => `Copied ${num}`,
+        toastCopiedSummary: 'Enquiry details copied to clipboard',
+        toastServiceSelected: (name) => `Selected: ${name}`,
+        toastSubmitted: 'Enquiry prepared successfully!',
+        timings: [
+          { id: 'morning', label: 'Morning Batch' },
+          { id: 'afternoon', label: 'Afternoon Batch' },
+          { id: 'evening', label: 'Evening Batch' },
+          { id: 'flexible', label: 'Flexible / Any Time' }
+        ],
+        services: [
+          {
+            id: 'car_training',
+            category: 'training',
+            icon: 'car',
+            badge: 'Training',
+            title: 'Car Driving Training',
+            desc: 'Beginner, intermediate, and advanced car driving modules covering parking techniques, highway driving, traffic rules, and emergency handling.',
+            points: ['Parking & Reverse Techniques', 'Highway & City Road Practice', 'RTO Driving Test Preparation']
+          },
+          {
+            id: 'bike_training',
+            category: 'training',
+            icon: 'bike',
+            badge: 'Training',
+            title: 'Two-Wheeler Training',
+            desc: 'Safe hands-on training for gear motorcycles and gearless scooters with focus on balance, traffic safety, and RTO track tests.',
+            points: ['Gear & Gearless Options', 'Figure-8 Track Practice', 'Road Safety Essentials']
+          },
+          {
+            id: 'llr_dl',
+            category: 'rto',
+            icon: 'id-card',
+            badge: 'RTO Service',
+            title: 'LLR & Permanent License (DL)',
+            desc: 'Complete assistance for Learner’s License (LLR) and Permanent Driving License (DL) applications, test slot booking, and guidance.',
+            points: ['Application Assistance', 'LLR & DL Test Preparation', 'Document Verification']
+          },
+          {
+            id: 'renewal',
+            category: 'rto',
+            icon: 'refresh-cw',
+            badge: 'RTO Service',
+            title: 'Driving License Renewal',
+            desc: 'Smooth, hassle-free assistance for renewing expired or expiring private and commercial driving licenses.',
+            points: ['Private & Transport Licenses', 'Form & Paperwork Support', 'Fast RTO Processing']
+          },
+          {
+            id: 'name_transfer_fc',
+            category: 'rto',
+            icon: 'file-check-2',
+            badge: 'RTO Service',
+            title: 'Name Transfer & FC',
+            desc: 'Reliable handling of vehicle ownership transfer (RC Name Transfer) and Fitness Certificate (FC) renewals.',
+            points: ['RC Ownership Transfer', 'Vehicle FC Renewal Support', 'Complete Documentation']
+          },
+          {
+            id: 'all_rto',
+            category: 'rto',
+            icon: 'building-2',
+            badge: 'RTO Service',
+            title: 'Complete RTO Consultancy',
+            desc: 'One-stop consultancy for all driving license and vehicle registration paperwork at the local RTO.',
+            points: ['Address Change & Duplicate DL', 'Vehicle Paperwork Guidance', 'End-to-End Assistance']
+          }
+        ],
+        checklists: {
+          new_license: {
+            heading: 'Documents for New LLR / Permanent DL',
+            items: [
+              { id: 'nl_1', title: 'Aadhaar Card', note: 'Identity and address proof' },
+              { id: 'nl_2', title: 'Age Proof', note: 'Birth Certificate / School TC / PAN Card' },
+              { id: 'nl_3', title: 'Passport-Size Photos', note: '4 recent color photographs' },
+              { id: 'nl_4', title: 'Blood Group Details', note: 'Required for license application' }
+            ]
+          },
+          renewal: {
+            heading: 'Documents for Driving License Renewal',
+            items: [
+              { id: 'rn_1', title: 'Original Driving License', note: 'Existing DL card/booklet' },
+              { id: 'rn_2', title: 'Aadhaar Card Copy', note: 'For address verification' },
+              { id: 'rn_3', title: 'Passport-Size Photos', note: '2 to 4 recent color photographs' },
+              { id: 'rn_4', title: 'Medical Certificate (Form 1A)', note: 'Required for applicants aged 40+' }
+            ]
+          },
+          rto_fc: {
+            heading: 'Documents for Name Transfer & FC',
+            items: [
+              { id: 'fc_1', title: 'Original RC Book / Smart Card', note: 'Registration Certificate of the vehicle' },
+              { id: 'fc_2', title: 'Valid Vehicle Insurance', note: 'Active insurance policy copy' },
+              { id: 'fc_3', title: 'Pollution Certificate (PUC)', note: 'Valid emission check certificate' },
+              { id: 'fc_4', title: 'Buyer & Seller ID Proofs', note: 'Aadhaar copies and passport photos' }
+            ]
+          }
+        },
+        faqs: [
+          {
+            q: 'What are the driving class timings?',
+            a: 'We offer flexible scheduling from Monday to Sunday across morning, afternoon, and evening slots to suit students and working professionals.'
+          },
+          {
+            q: 'Can I apply for both Car and Two-Wheeler licenses together?',
+            a: 'Yes! We provide combined training and RTO assistance for both Motorcycle with Gear (MCWG) and Light Motor Vehicle (LMV) licenses.'
+          },
+          {
+            q: 'Can I avail RTO services without enrolling in driving classes?',
+            a: 'Absolutely. You can reach out to us independently for license renewal, vehicle name transfer, Fitness Certificate (FC), and other RTO paperwork.'
+          },
+          {
+            q: 'How can I know the exact course fees?',
+            a: 'Fees depend on the specific course module or RTO service required. Please call 99441 37941, 94433 71979, or 95003 20029 directly for exact fee details.'
+          }
+        ]
+      }
+    };
+
+    const state = {
+      lang: 'ta',
+      serviceFilter: 'all',
+      selectedService: 'car_training',
+      checklistTab: 'new_license',
+      checkedDocs: {},
+      openFaq: 0,
+      lastEnquiryText: ''
+    };
+
+    try {
+      const savedLang = localStorage.getItem('sana_ds_lang');
+      if (savedLang === 'ta' || savedLang === 'en') state.lang = savedLang;
+      const savedDocs = JSON.parse(localStorage.getItem('sana_ds_docs') || '{}');
+      if (savedDocs && typeof savedDocs === 'object') state.checkedDocs = savedDocs;
+    } catch (e) {
+      // Ignore storage access restrictions
+    }
+
+    function savePrefs() {
+      try {
+        localStorage.setItem('sana_ds_lang', state.lang);
+        localStorage.setItem('sana_ds_docs', JSON.stringify(state.checkedDocs));
+      } catch (e) {
+        // Ignore storage access restrictions
+      }
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      const toastText = document.getElementById('toastText');
+      toastText.textContent = msg;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 2800);
+    }
+
+    function copyText(text, successMsg) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast(successMsg)).catch(() => fallbackCopy(text, successMsg));
+      } else {
+        fallbackCopy(text, successMsg);
+      }
+    }
+
+    function fallbackCopy(text, successMsg) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast(successMsg);
+      } catch (e) {
+        showToast(text);
+      }
+      document.body.removeChild(ta);
+    }
+
+    function renderStaticText() {
+      const t = translations[state.lang];
+      document.documentElement.lang = state.lang;
+
+      const textIds = [
+        'brandTitle', 'brandSubtitle', 'navCourses', 'navChecklist', 'navEnroll', 'navFaq', 'navContact',
+        'langToggleLabel', 'heroBadge', 'heroTitle', 'heroDesc', 'heroCtaPrimaryText', 'heroCtaWhatsappText',
+        'statRatingLabel', 'statTimingTitle', 'statTimingLabel', 'statLocationTitle', 'statLocationLabel',
+        'heroCardHeading', 'coursesEyebrow', 'coursesTitle', 'coursesSubtitle',
+        'checklistEyebrow', 'checklistTitle', 'checklistSubtitle', 'resetChecklistLabel',
+        'enrollEyebrow', 'enrollTitle', 'enrollSubtitle', 'enrollStepsTitle',
+        'enrollStep1', 'enrollStep2', 'enrollStep3', 'labelName', 'labelPhone', 'labelService',
+        'labelTiming', 'labelMessage', 'submitBtnText', 'whatsappShareLabel', 'copySummaryLabel',
+        'faqEyebrow', 'faqTitle', 'contactEyebrow', 'contactTitle', 'addressLabel', 'addressText',
+        'openMapsLabel', 'hoursLabel', 'hoursText', 'directContactTitle', 'directContactDesc',
+        'contactWhatsappLabel', 'footerCopy', 'footerHome', 'footerCourses', 'footerEnroll'
+      ];
+
+      textIds.forEach(id => {
+        const el = document.getElementById(id);
+        if (el && t[id] !== undefined) el.textContent = t[id];
+      });
+
+      const statusSpan = document.querySelector('#heroCardStatus span:last-child');
+      if (statusSpan) statusSpan.textContent = t.heroCardStatus;
+
+      document.querySelectorAll('[data-phone-label="1"]').forEach(el => el.textContent = t.phoneLabel1);
+      document.querySelectorAll('[data-phone-label="2"]').forEach(el => el.textContent = t.phoneLabel2);
+      document.querySelectorAll('[data-phone-label="3"]').forEach(el => el.textContent = t.phoneLabel3);
+      document.querySelectorAll('[data-call-now]').forEach(el => el.textContent = t.callNow);
+
+      document.querySelectorAll('.mobile-nav-link').forEach(el => {
+        const key = el.getAttribute('data-key');
+        if (key && t[key]) el.textContent = t[key];
+      });
+
+      document.getElementById('inputName').placeholder = t.placeholderName;
+      document.getElementById('inputPhone').placeholder = t.placeholderPhone;
+      document.getElementById('inputMessage').placeholder = t.placeholderMessage;
+
+      // Update filter button labels
+      document.querySelector('[data-filter="all"]').textContent = t.filterAll;
+      document.querySelector('[data-filter="training"]').textContent = t.filterTraining;
+      document.querySelector('[data-filter="rto"]').textContent = t.filterRto;
+
+      // Update checklist tab labels
+      document.querySelector('[data-checklist-tab="new_license"]').textContent = t.tabNewLicense;
+      document.querySelector('[data-checklist-tab="renewal"]').textContent = t.tabRenewal;
+      document.querySelector('[data-checklist-tab="rto_fc"]').textContent = t.tabRtoFc;
+    }
+
+    function renderServices() {
+      const t = translations[state.lang];
+      const grid = document.getElementById('servicesGrid');
+      const filtered = state.serviceFilter === 'all'
+        ? t.services
+        : t.services.filter(s => s.category === state.serviceFilter);
+
+      grid.innerHTML = filtered.map(service => {
+        const isTraining = service.category === 'training';
+        const badgeClass = isTraining
+          ? 'bg-amber-100 text-amber-800'
+          : 'bg-sky-100 text-sky-800';
+        const iconWrapClass = isTraining
+          ? 'bg-amber-500/15 text-amber-600'
+          : 'bg-sky-500/15 text-sky-600';
+
+        return `
+          <article class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm hover:shadow-md hover:border-amber-300 transition-all flex flex-col justify-between fade-in">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <div class="w-11 h-11 rounded-xl ${iconWrapClass} flex items-center justify-center">
+                  <i data-lucide="${service.icon}" class="w-5 h-5"></i>
+                </div>
+                <span class="px-2.5 py-1 rounded-full text-xs font-bold ${badgeClass}">${service.badge}</span>
+              </div>
+              <h3 class="text-lg font-extrabold text-slate-900 mb-2">${service.title}</h3>
+              <p class="text-sm text-slate-600 leading-relaxed mb-4">${service.desc}</p>
+              <ul class="space-y-1.5 mb-5">
+                ${service.points.map(pt => `
+                  <li class="flex items-center gap-2 text-xs sm:text-sm text-slate-700">
+                    <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+                    <span>${pt}</span>
+                  </li>
+                `).join('')}
+              </ul>
+            </div>
+            <div class="pt-4 border-t border-slate-100 space-y-2.5">
+              <div class="text-xs font-semibold text-slate-500 flex items-center gap-1.5">
+                <i data-lucide="phone" class="w-3.5 h-3.5 text-amber-600"></i>
+                <span>${t.callForFee}</span>
+              </div>
+              <button
+                type="button"
+                data-select-service="${service.id}"
+                class="select-service-btn w-full py-2.5 px-4 rounded-xl bg-slate-900 hover:bg-amber-500 hover:text-slate-950 text-white font-bold text-xs sm:text-sm transition-colors flex items-center justify-center gap-1.5"
+              >
+                <span>${t.selectServiceBtn}</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </button>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      // Update filter tab active styling
+      document.querySelectorAll('.service-filter-btn').forEach(btn => {
+        const active = btn.getAttribute('data-filter') === state.serviceFilter;
+        btn.className = active
+          ? 'service-filter-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-bold transition-all bg-white text-slate-900 shadow-sm'
+          : 'service-filter-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-bold transition-all text-slate-600 hover:text-slate-900';
+      });
+    }
+
+    function renderChecklist() {
+      const t = translations[state.lang];
+      const data = t.checklists[state.checklistTab];
+      document.getElementById('checklistActiveHeading').textContent = data.heading;
+
+      const doneCount = data.items.filter(item => !!state.checkedDocs[item.id]).length;
+      const pct = data.items.length ? Math.round((doneCount / data.items.length) * 100) : 0;
+      document.getElementById('checklistProgressText').textContent = t.progressTemplate(doneCount, data.items.length);
+      document.getElementById('checklistProgressBar').style.width = `${pct}%`;
+
+      const container = document.getElementById('checklistItems');
+      container.innerHTML = data.items.map(item => {
+        const checked = !!state.checkedDocs[item.id];
+        return `
+          <label class="flex items-start gap-3 p-4 rounded-xl border cursor-pointer transition-all ${checked ? 'bg-amber-50 border-amber-400' : 'bg-white border-slate-200 hover:border-slate-300'}">
+            <input
+              type="checkbox"
+              data-doc-id="${item.id}"
+              class="doc-checkbox mt-1 w-4 h-4 rounded accent-amber-600 shrink-0"
+              ${checked ? 'checked' : ''}
+            />
+            <div>
+              <div class="text-sm font-bold ${checked ? 'text-slate-900 line-through decoration-amber-600' : 'text-slate-900'}">${item.title}</div>
+              <div class="text-xs text-slate-600 mt-0.5">${item.note}</div>
+            </div>
+          </label>
+        `;
+      }).join('');
+
+      document.querySelectorAll('.checklist-tab-btn').forEach(btn => {
+        const active = btn.getAttribute('data-checklist-tab') === state.checklistTab;
+        btn.className = active
+          ? 'checklist-tab-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold border transition-all bg-slate-900 text-white border-slate-900'
+          : 'checklist-tab-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold border transition-all bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100';
+      });
+    }
+
+    function renderFormSelects() {
+      const t = translations[state.lang];
+      const serviceSelect = document.getElementById('inputService');
+      serviceSelect.innerHTML = t.services.map(s => `
+        <option value="${s.id}" ${s.id === state.selectedService ? 'selected' : ''}>${s.title}</option>
+      `).join('');
+
+      const timingSelect = document.getElementById('inputTiming');
+      const currentTiming = timingSelect.value || 'morning';
+      timingSelect.innerHTML = t.timings.map(tm => `
+        <option value="${tm.id}" ${tm.id === currentTiming ? 'selected' : ''}>${tm.label}</option>
+      `).join('');
+    }
+
+    function renderFaqs() {
+      const t = translations[state.lang];
+      const list = document.getElementById('faqList');
+      list.innerHTML = t.faqs.map((item, idx) => {
+        const isOpen = state.openFaq === idx;
+        return `
+          <div class="border border-slate-200 rounded-2xl overflow-hidden bg-slate-50">
+            <button
+              type="button"
+              data-faq-idx="${idx}"
+              aria-expanded="${isOpen}"
+              class="faq-toggle-btn w-full flex items-center justify-between gap-4 px-5 py-4 text-left font-bold text-sm sm:text-base text-slate-900 hover:bg-slate-100 transition-colors"
+            >
+              <span>${item.q}</span>
+              <i data-lucide="chevron-down" class="w-5 h-5 text-amber-600 shrink-0 transition-transform ${isOpen ? 'rotate-180' : ''}"></i>
+            </button>
+            <div class="${isOpen ? 'block' : 'hidden'} px-5 pb-4 text-sm text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3 bg-white">
+              ${item.a}
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderAll() {
+      renderStaticText();
+      renderServices();
+      renderChecklist();
+      renderFormSelects();
+      renderFaqs();
+      if (window.lucide) window.lucide.createIcons();
+    }
+
+    // Event Listeners
+    document.getElementById('langToggleBtn').addEventListener('click', () => {
+      state.lang = state.lang === 'ta' ? 'en' : 'ta';
+      savePrefs();
+      renderAll();
+    });
+
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.toggle('hidden');
+      mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+    });
+
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    document.querySelectorAll('.copy-phone-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const num = btn.getAttribute('data-copy-phone');
+        copyText(num, translations[state.lang].toastCopiedPhone(num));
+      });
+    });
+
+    document.querySelectorAll('.service-filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.serviceFilter = btn.getAttribute('data-filter');
+        renderServices();
+        if (window.lucide) window.lucide.createIcons();
+      });
+    });
+
+    document.getElementById('servicesGrid').addEventListener('click', (e) => {
+      const btn = e.target.closest('.select-service-btn');
+      if (!btn) return;
+      const serviceId = btn.getAttribute('data-select-service');
+      state.selectedService = serviceId;
+      renderFormSelects();
+      const serviceObj = translations[state.lang].services.find(s => s.id === serviceId);
+      if (serviceObj) showToast(translations[state.lang].toastServiceSelected(serviceObj.title));
+      document.getElementById('enroll').scrollIntoView({ behavior: 'smooth' });
+    });
+
+    document.querySelectorAll('.checklist-tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.checklistTab = btn.getAttribute('data-checklist-tab');
+        renderChecklist();
+      });
+    });
+
+    document.getElementById('checklistItems').addEventListener('change', (e) => {
+      if (!e.target.classList.contains('doc-checkbox')) return;
+      const id = e.target.getAttribute('data-doc-id');
+      state.checkedDocs[id] = e.target.checked;
+      savePrefs();
+      renderChecklist();
+    });
+
+    document.getElementById('resetChecklistBtn').addEventListener('click', () => {
+      const currentItems = translations[state.lang].checklists[state.checklistTab].items;
+      currentItems.forEach(item => { delete state.checkedDocs[item.id]; });
+      savePrefs();
+      renderChecklist();
+    });
+
+    document.getElementById('faqList').addEventListener('click', (e) => {
+      const btn = e.target.closest('.faq-toggle-btn');
+      if (!btn) return;
+      const idx = Number(btn.getAttribute('data-faq-idx'));
+      state.openFaq = state.openFaq === idx ? null : idx;
+      renderFaqs();
+      if (window.lucide) window.lucide.createIcons();
+    });
+
+    document.getElementById('enrollForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const t = translations[state.lang];
+      const nameInput = document.getElementById('inputName');
+      const phoneInput = document.getElementById('inputPhone');
+      const serviceSelect = document.getElementById('inputService');
+      const timingSelect = document.getElementById('inputTiming');
+      const msgInput = document.getElementById('inputMessage');
+
+      const errorName = document.getElementById('errorName');
+      const errorPhone = document.getElementById('errorPhone');
+
+      const nameVal = nameInput.value.trim();
+      const phoneVal = phoneInput.value.replace(/\D/g, '');
+      let valid = true;
+
+      if (!nameVal) {
+        errorName.textContent = t.errorName;
+        errorName.classList.remove('hidden');
+        valid = false;
+      } else {
+        errorName.classList.add('hidden');
+      }
+
+      if (phoneVal.length !== 10) {
+        errorPhone.textContent = t.errorPhone;
+        errorPhone.classList.remove('hidden');
+        valid = false;
+      } else {
+        errorPhone.classList.add('hidden');
+      }
+
+      if (!valid) return;
+
+      const serviceLabel = serviceSelect.options[serviceSelect.selectedIndex].text;
+      const timingLabel = timingSelect.options[timingSelect.selectedIndex].text;
+      const msgVal = msgInput.value.trim();
+      const refCode = 'SANA-' + String(Math.floor(1000 + Math.random() * 9000));
+
+      const summaryLines = [
+        `Shri Alagu Natchi Amman Driving School - Enquiry (${refCode})`,
+        `Name: ${nameVal}`,
+        `Mobile: ${phoneVal}`,
+        `Service: ${serviceLabel}`,
+        `Preferred Timing: ${timingLabel}`
+      ];
+      if (msgVal) summaryLines.push(`Notes: ${msgVal}`);
+      state.lastEnquiryText = summaryLines.join('\n');
+
+      document.getElementById('resultHeading').textContent = `${t.resultHeading} (${refCode})`;
+      document.getElementById('resultSubtext').textContent = t.resultSubtext;
+
+      const box = document.getElementById('resultSummaryBox');
+      box.innerHTML = summaryLines.slice(1).map(line => `<div>${line.replace(/</g, '&lt;')}</div>`).join('');
+
+      const waUrl = `https://wa.me/919944137941?text=${encodeURIComponent(state.lastEnquiryText)}`;
+      document.getElementById('whatsappShareLink').href = waUrl;
+
+      const resultPanel = document.getElementById('enquiryResult');
+      resultPanel.classList.remove('hidden');
+      resultPanel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      showToast(t.toastSubmitted);
+      if (window.lucide) window.lucide.createIcons();
+    });
+
+    document.getElementById('copySummaryBtn').addEventListener('click', () => {
+      if (!state.lastEnquiryText) return;
+      copyText(state.lastEnquiryText, translations[state.lang].toastCopiedSummary);
+    });
+
+    // Initial render
+    renderAll();
+  </script>
+</body>
+</html>
